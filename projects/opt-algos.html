@@ -10,26 +10,18 @@
   <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" defer></script>
 </head>
 <body>
-<div class="container">
-  <aside class="sidebar">
-    <div class="profile-block">
-      <a href="../index.html"><img src="../profile.jpg" alt="Lefteris Polychronakis" class="profile-img"/></a>
-      <h1 class="profile-name">Lefteris<br>Polychronakis</h1>
-      <p class="profile-role">MSc ML / AI · Data Science<br>Machine Learning · Analytics</p>
-      <p class="profile-location">📍 Heraklion, Greece</p>
-      <div class="socials">
-        <a href="https://www.linkedin.com/in/lefterispolychronakis" target="_blank" rel="noopener" class="social-link" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-        <a href="https://github.com/lpoly" target="_blank" rel="noopener" class="social-link" title="GitHub"><i class="fab fa-github"></i></a>
-        <a href="https://www.youtube.com/@LefterisPolychronakis" target="_blank" rel="noopener" class="social-link" title="YouTube"><i class="fab fa-youtube"></i></a>
-      </div>
-    </div>
-    <div class="sb-section"><span class="sb-label">About</span><p class="sb-text">MSc in Computer Science & Engineering with a Mathematics BSc. Hands-on experience in Python, ML, time-series forecasting, and remote sensing.</p></div>
-    <div class="sb-section"><span class="sb-label">Skills</span><div class="tags"><span class="tag">Python</span><span class="tag">Machine Learning</span><span class="tag">Data Analysis</span><span class="tag">Statistics</span><span class="tag">Time Series</span><span class="tag">Probabilistic Modeling</span><span class="tag">Remote Sensing</span><span class="tag">SQL</span><span class="tag">Computer Vision</span></div></div>
-    <div class="sb-section"><span class="sb-label">Languages</span><ul class="sb-list"><li>Greek <span class="meta">Native</span></li><li>English <span class="meta">C2</span></li><li>German <span class="meta">B2</span></li></ul></div>
-    <div class="sb-section"><span class="sb-label">Interests</span><ul class="sb-list"><li>🚣‍♂️ Competitive Kayaking</li><li>🏔️ Hiking & Nature</li><li>🏺 History</li><li>🌍 Geopolitics</li></ul></div>
-  </aside>
+<div class="wrap">
+  <nav class="bar">
+    <a class="name" href="../index.html">Lefteris Polychronakis</a>
+    <ul>
+      <li><a href="./projects.html">Projects</a></li>
+      <li><a href="../index.html#experience">Experience</a></li>
+      <li><a href="../index.html#education">Education</a></li>
+    </ul>
+  </nav>
+</div>
 
-  <main class="main-content">
+<main class="page">
     <div class="details-block">
         <a href="./projects.html" class="back-arrow">← Back to Projects</a>
     
@@ -37,11 +29,7 @@
     
         <img src="../graphics/projects/project-images/opt-algos.jpg" alt="Optimization Algorithms" class="details-img" />
     
-        <div class="tags">
-          <span class="tag">Python</span>
-          <span class="tag">Optimization</span>
-          <span class="tag">Gradient Descent</span>
-        </div>
+        <p class="stack">Python, Optimization, Gradient Descent</p>
     
         <h3>Brief</h3>
         <p>In this project, I implemented and compared several first-order optimization algorithms from scratch, including Steepest Descent (Gradient Descent with Line-Search), Momentum Gradient Descent, and Nesterov Accelerated Gradient Descent (NAGD). I also developed a custom Armijo backtracking line search to determine adaptive step sizes. These algorithms were then tested across convex and non-convex functions, as well as on a signal denoising task, to analyze their convergence behavior and robustness.</p>
@@ -307,8 +295,17 @@
     
         </div>
   </main>
-</div>
-<footer>Last updated: March 25, 2026</footer>
+
+<footer class="night">
+  <div class="wrap">
+    <span>Lefteris Polychronakis, Heraklion, Greece. Last updated: March 25, 2026</span>
+    <p class="links">
+      <a href="https://www.linkedin.com/in/lefterispolychronakis" target="_blank" rel="noopener"><i class="fab fa-linkedin-in" aria-hidden="true"></i>LinkedIn</a>
+      <a href="https://github.com/lpoly" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i>GitHub</a>
+      <a href="https://www.youtube.com/@LefterisPolychronakis" target="_blank" rel="noopener"><i class="fab fa-youtube" aria-hidden="true"></i>YouTube</a>
+    </p>
+  </div>
+</footer>
 <link rel="stylesheet" href="../assets/css/rag-chat-widget.css"/>
 <script src="../assets/js/rag-chat-widget.js" defer></script>
 </body>

@@ -9,43 +9,25 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
 </head>
 <body>
-<div class="container">
-  <aside class="sidebar">
-    <div class="profile-block">
-      <a href="../index.html"><img src="../profile.jpg" alt="Lefteris Polychronakis" class="profile-img"/></a>
-      <h1 class="profile-name">Lefteris<br>Polychronakis</h1>
-      <p class="profile-role">MSc ML / AI · Data Science<br>Machine Learning · Analytics</p>
-      <p class="profile-location">📍 Heraklion, Greece</p>
-      <div class="socials">
-        <a href="https://www.linkedin.com/in/lefterispolychronakis" target="_blank" rel="noopener" class="social-link" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-        <a href="https://github.com/lpoly" target="_blank" rel="noopener" class="social-link" title="GitHub"><i class="fab fa-github"></i></a>
-        <a href="https://www.youtube.com/@LefterisPolychronakis" target="_blank" rel="noopener" class="social-link" title="YouTube"><i class="fab fa-youtube"></i></a>
-      </div>
-    </div>
-    <div class="sb-section"><span class="sb-label">About</span><p class="sb-text">MSc in Computer Science &amp; Engineering with a Mathematics BSc. Hands-on experience in Python, ML, time-series forecasting, and remote sensing.</p></div>
-    <div class="sb-section"><span class="sb-label">Skills</span><div class="tags"><span class="tag">Python</span><span class="tag">Machine Learning</span><span class="tag">Data Analysis</span><span class="tag">Statistics</span><span class="tag">Time Series</span><span class="tag">Probabilistic Modeling</span><span class="tag">Remote Sensing</span><span class="tag">SQL</span><span class="tag">Computer Vision</span></div></div>
-    <div class="sb-section"><span class="sb-label">Languages</span><ul class="sb-list"><li>Greek <span class="meta">Native</span></li><li>English <span class="meta">C2</span></li><li>German <span class="meta">B2</span></li></ul></div>
-    <div class="sb-section"><span class="sb-label">Interests</span><ul class="sb-list"><li>🚣‍♂️ Competitive Kayaking</li><li>🏔️ Hiking &amp; Nature</li><li>🏺 History</li><li>🌍 Geopolitics</li></ul></div>
-  </aside>
+<div class="wrap">
+  <nav class="bar">
+    <a class="name" href="../index.html">Lefteris Polychronakis</a>
+    <ul>
+      <li><a href="./projects.html">Projects</a></li>
+      <li><a href="../index.html#experience">Experience</a></li>
+      <li><a href="../index.html#education">Education</a></li>
+    </ul>
+  </nav>
+</div>
 
-  <main class="main-content">
+<main class="page">
     <div class="details-block">
       <a href="./projects.html" class="back-arrow">← Back to Projects</a>
       <h2>Portfolio Chatbot — RAG Assistant</h2>
 
       <img src="../graphics/projects/project-images/cv-rag-thumb.jpg" alt="Portfolio RAG Chatbot" class="details-img"/>
 
-      <div class="tags">
-        <span class="tag">Python</span>
-        <span class="tag">RAG</span>
-        <span class="tag">LangChain</span>
-        <span class="tag">LLMs</span>
-        <span class="tag">FAISS</span>
-        <span class="tag">Embeddings</span>
-        <span class="tag">Groq</span>
-        <span class="tag">Gradio</span>
-        <span class="tag">NLP</span>
-      </div>
+      <p class="stack">Python, RAG, LangChain, LLMs, FAISS, Embeddings, Groq, Gradio, NLP</p>
 
       <div class="project-link-row">
         <a href="https://huggingface.co/spaces/lpoly/CV_RAG" target="_blank" rel="noopener" class="project-link-btn" aria-label="Open live Portfolio Chatbot on Hugging Face">
@@ -91,8 +73,17 @@
       </ul>
     </div>
   </main>
-</div>
-<footer>Last updated: June 2, 2026</footer>
+
+<footer class="night">
+  <div class="wrap">
+    <span>Lefteris Polychronakis, Heraklion, Greece. Last updated: June 2, 2026</span>
+    <p class="links">
+      <a href="https://www.linkedin.com/in/lefterispolychronakis" target="_blank" rel="noopener"><i class="fab fa-linkedin-in" aria-hidden="true"></i>LinkedIn</a>
+      <a href="https://github.com/lpoly" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i>GitHub</a>
+      <a href="https://www.youtube.com/@LefterisPolychronakis" target="_blank" rel="noopener"><i class="fab fa-youtube" aria-hidden="true"></i>YouTube</a>
+    </p>
+  </div>
+</footer>
 <link rel="stylesheet" href="../assets/css/rag-chat-widget.css"/>
 <script src="../assets/js/rag-chat-widget.js" defer></script>
 </body>

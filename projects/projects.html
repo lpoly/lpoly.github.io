@@ -9,135 +9,94 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
 </head>
 <body>
-<div class="container">
 
-  <aside class="sidebar">
-    <div class="profile-block">
-      <a href="../index.html"><img src="../profile.jpg" alt="Lefteris Polychronakis" class="profile-img"/></a>
-      <h1 class="profile-name">Lefteris<br>Polychronakis</h1>
-      <p class="profile-role">MSc ML / AI · Data Science<br>Machine Learning · Analytics</p>
-      <p class="profile-location">📍 Heraklion, Greece</p>
-      <div class="socials">
-        <a href="https://www.linkedin.com/in/lefterispolychronakis" target="_blank" rel="noopener" class="social-link" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-        <a href="https://github.com/lpoly" target="_blank" rel="noopener" class="social-link" title="GitHub"><i class="fab fa-github"></i></a>
-        <a href="https://www.youtube.com/@LefterisPolychronakis" target="_blank" rel="noopener" class="social-link" title="YouTube"><i class="fab fa-youtube"></i></a>
-      </div>
-    </div>
-    <div class="sb-section">
-      <span class="sb-label">About</span>
-      <p class="sb-text">MSc in Computer Science &amp; Engineering with a Mathematics BSc. Hands-on experience in Python, ML, time-series forecasting, and remote sensing.</p>
-    </div>
-    <div class="sb-section">
-      <span class="sb-label">Skills</span>
-      <div class="tags">
-        <span class="tag">Python</span><span class="tag">Machine Learning</span><span class="tag">Data Analysis</span>
-        <span class="tag">Statistics</span><span class="tag">Time Series</span><span class="tag">Probabilistic Modeling</span>
-        <span class="tag">Remote Sensing</span><span class="tag">SQL</span><span class="tag">Computer Vision</span>
-      </div>
-    </div>
-    <div class="sb-section">
-      <span class="sb-label">Languages</span>
-      <ul class="sb-list">
-        <li>Greek <span class="meta">Native</span></li>
-        <li>English <span class="meta">C2</span></li>
-        <li>German <span class="meta">B2</span></li>
-      </ul>
-    </div>
-    <div class="sb-section">
-      <span class="sb-label">Interests</span>
-      <ul class="sb-list">
-        <li>🚣‍♂️ Competitive Kayaking</li>
-        <li>🏔️ Hiking &amp; Nature</li>
-        <li>🏺 History</li>
-        <li>🌍 Geopolitics</li>
-      </ul>
-    </div>
-  </aside>
+<div class="wrap">
+  <nav class="bar">
+    <a class="name" href="../index.html">Lefteris Polychronakis</a>
+    <ul>
+      <li><a href="./projects.html">Projects</a></li>
+      <li><a href="../index.html#experience">Experience</a></li>
+      <li><a href="../index.html#education">Education</a></li>
+    </ul>
+  </nav>
 
-  <main class="main-content">
-    <section class="card">
-      <div class="section-hd">
-        <a href="../index.html" class="back-arrow" style="margin-bottom:0;">← Back</a>
-        <h2 class="section-title">All Projects</h2>
-        <div class="section-rule"></div>
-      </div>
-      <div class="projects-grid">
+  <main>
+    <section style="padding-top: 48px;">
+      <div class="hd"><h1>All projects</h1><a href="../index.html">Back to home</a></div>
+      <div class="trio first">
 
-        <a href="./cv-rag.html" class="proj-card">
-          <img src="../graphics/projects/project-images/cv-rag-thumb.jpg" alt="Portfolio RAG Chatbot" class="proj-img"/>
-          <div class="proj-body">
-            <div class="tags"><span class="tag">Python</span><span class="tag">RAG</span><span class="tag">LangChain</span><span class="tag">LLMs</span><span class="tag">FAISS</span><span class="tag">Gradio</span></div>
-            <h3 class="proj-title">Portfolio Chatbot — RAG Assistant</h3>
-            <p class="proj-desc">Live AI assistant deployed on Hugging Face that answers questions about my CV, projects, and background using retrieval-augmented generation over my own documents.</p>
-            <div class="proj-read">Read more →</div>
-          </div>
+        <a class="work" href="./igarss-2026.html">
+          <img src="../graphics/projects/project-images/cygnss-constellation.png" alt=""/>
+          <span class="kind">Paper, IGARSS 2026</span>
+          <h3>Multi-Source Uncertainty Aware Fusion for Soil Moisture Estimation</h3>
+          <p>IGARSS 2026 accepted paper on uncertainty-aware fusion of SMAP and CYGNSS data for soil moisture estimation.</p>
+          <p class="stack">Python, remote sensing, machine learning, GNSS-R</p>
         </a>
 
-        <a href="./pv-production.html" class="proj-card">
-          <img src="../graphics/projects/project-images/pv-panels.jpg" alt="PV Production" class="proj-img"/>
-          <div class="proj-body">
-            <div class="tags"><span class="tag">Python</span><span class="tag">Machine Learning</span><span class="tag">Time-Series</span></div>
-            <h3 class="proj-title">An Application for Photovoltaic Power Production Prediction</h3>
-            <p class="proj-desc">Built an app for predicting PV production and revenue from rooftop solar panel data.</p>
-            <div class="proj-read">Read more →</div>
-          </div>
+        <a class="work" href="./cv-rag.html">
+          <img src="../graphics/projects/project-images/cv-rag-thumb.jpg" alt=""/>
+          <span class="kind">Live demo</span>
+          <h3>Portfolio Chatbot: RAG Assistant</h3>
+          <p>Live AI assistant deployed on Hugging Face that answers questions about my CV, projects, and background using retrieval-augmented generation over my own documents.</p>
+          <p class="stack">Python, RAG, LangChain, LLMs, FAISS, Gradio</p>
         </a>
 
-        <a href="./igarss-2026.html" class="proj-card">
-          <img src="../graphics/projects/project-images/cygnss-constellation.png" alt="IGARSS 2026" class="proj-img"/>
-          <div class="proj-body">
-            <div class="tags"><span class="tag">Python</span><span class="tag">Remote Sensing</span><span class="tag">Machine Learning</span><span class="tag">GNSS-R</span></div>
-            <h3 class="proj-title">Multi-Source Uncertainty Aware Fusion for Soil Moisture Estimation</h3>
-            <p class="proj-desc">IGARSS 2026 accepted paper on uncertainty-aware fusion of SMAP and CYGNSS data for soil moisture estimation.</p>
-            <div class="proj-read">Read more →</div>
-          </div>
+        <a class="work" href="./pv-production.html">
+          <img src="../graphics/projects/project-images/pv-panels.jpg" alt=""/>
+          <span class="kind">Application</span>
+          <h3>An Application for Photovoltaic Power Production Prediction</h3>
+          <p>Built an app for predicting PV production and revenue from rooftop solar panel data.</p>
+          <p class="stack">Python, machine learning, time series</p>
         </a>
 
-        <a href="./sudoku.html" class="proj-card">
-          <img src="../graphics/projects/project-images/sudoku.png" alt="AR Sudoku" class="proj-img"/>
-          <div class="proj-body">
-            <div class="tags"><span class="tag">Python</span><span class="tag">Computer Vision</span><span class="tag">Machine Learning</span></div>
-            <h3 class="proj-title">Augmented Reality Sudoku Solver</h3>
-            <p class="proj-desc">Mobile app that solves Sudoku puzzles using a live camera feed and CNN digit recognition.</p>
-            <div class="proj-read">Read more →</div>
-          </div>
+        <a class="work" href="./qa-system.html">
+          <img src="../graphics/projects/project-images/qa-system-thumb.jpg" alt=""/>
+          <span class="kind">Study</span>
+          <h3>Question Answering System with BERT, LLMs &amp; Passage Retrieval</h3>
+          <p>Benchmarked four Hugging Face transformer models on factoid and confirmation QA, with entity-level error analysis, LLM-based answer refinement, and BM25 vs. dense passage retrieval.</p>
+          <p class="stack">Python, NLP, transformers, LLMs, information retrieval</p>
         </a>
 
-        <a href="./qa-system.html" class="proj-card">
-          <img src="../graphics/projects/project-images/qa-system-thumb.jpg" alt="Question Answering System" class="proj-img"/>
-          <div class="proj-body">
-            <div class="tags"><span class="tag">Python</span><span class="tag">NLP</span><span class="tag">Transformers</span><span class="tag">LLMs</span><span class="tag">Information Retrieval</span></div>
-            <h3 class="proj-title">Question Answering System with BERT, LLMs &amp; Passage Retrieval</h3>
-            <p class="proj-desc">Benchmarked four Hugging Face transformer models on factoid and confirmation QA, with entity-level error analysis, LLM-based answer refinement, and BM25 vs. dense passage retrieval.</p>
-            <div class="proj-read">Read more →</div>
-          </div>
+        <a class="work" href="./sudoku.html">
+          <img src="../graphics/projects/project-images/sudoku.png" alt=""/>
+          <span class="kind">Mobile app</span>
+          <h3>Augmented Reality Sudoku Solver</h3>
+          <p>Mobile app that solves Sudoku puzzles using a live camera feed and CNN digit recognition.</p>
+          <p class="stack">Python, computer vision, machine learning</p>
         </a>
 
-        <a href="./robotic-arm.html" class="proj-card">
-          <img src="../graphics/projects/project-images/robotic-arm.jpg" alt="Robotic Arm" class="proj-img"/>
-          <div class="proj-body">
-            <div class="tags"><span class="tag">Python</span><span class="tag">Control Theory</span><span class="tag">Optimization</span></div>
-            <h3 class="proj-title">Optimizing the Trajectory of a Robotic Arm</h3>
-            <p class="proj-desc">Used simulation and control theory to optimize robotic motion via gradient-based inverse kinematics.</p>
-            <div class="proj-read">Read more →</div>
-          </div>
+        <a class="work" href="./robotic-arm.html">
+          <img src="../graphics/projects/project-images/robotic-arm.jpg" alt=""/>
+          <span class="kind">Simulation</span>
+          <h3>Optimizing the Trajectory of a Robotic Arm</h3>
+          <p>Used simulation and control theory to optimize robotic motion via gradient-based inverse kinematics.</p>
+          <p class="stack">Python, control theory, optimization</p>
         </a>
 
-        <a href="./opt-algos.html" class="proj-card">
-          <img src="../graphics/projects/project-images/opt-algos.jpg" alt="Optimization Algorithms" class="proj-img"/>
-          <div class="proj-body">
-            <div class="tags"><span class="tag">Python</span><span class="tag">Optimization</span><span class="tag">Gradient Descent</span></div>
-            <h3 class="proj-title">A Comparative Study on First Order Optimization Algorithms</h3>
-            <p class="proj-desc">Compared Steepest Descent, Momentum GD, and NAGD on benchmark functions and signal denoising.</p>
-            <div class="proj-read">Read more →</div>
-          </div>
+        <a class="work" href="./opt-algos.html">
+          <img src="../graphics/projects/project-images/opt-algos.jpg" alt=""/>
+          <span class="kind">Study</span>
+          <h3>A Comparative Study on First Order Optimization Algorithms</h3>
+          <p>Compared Steepest Descent, Momentum GD, and NAGD on benchmark functions and signal denoising.</p>
+          <p class="stack">Python, optimization, gradient descent</p>
         </a>
 
       </div>
     </section>
   </main>
 </div>
-<footer>Last updated: March 25, 2026</footer>
+
+<footer class="night">
+  <div class="wrap">
+    <span>Lefteris Polychronakis, Heraklion, Greece. Last updated: November 22, 2026</span>
+    <p class="links">
+      <a href="https://www.linkedin.com/in/lefterispolychronakis" target="_blank" rel="noopener"><i class="fab fa-linkedin-in" aria-hidden="true"></i>LinkedIn</a>
+      <a href="https://github.com/lpoly" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i>GitHub</a>
+      <a href="https://www.youtube.com/@LefterisPolychronakis" target="_blank" rel="noopener"><i class="fab fa-youtube" aria-hidden="true"></i>YouTube</a>
+    </p>
+  </div>
+</footer>
+
 <link rel="stylesheet" href="../assets/css/rag-chat-widget.css"/>
 <script src="../assets/js/rag-chat-widget.js" defer></script>
 </body>
