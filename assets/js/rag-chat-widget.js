@@ -57,6 +57,11 @@
     return t.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;");
   }
 
+  // The backend may end a reply with a "Sources:" list of file names; hide it.
+  function stripSources(t) {
+    return t.replace(/(^|\n)[ \t]*[*_#]*[ \t]*sources?[ \t]*[*_]*:[*_]*[^\n]*(\n[ \t]*([-*•]|\d+[.)])[^\n]*|\n[ \t]*)*$/i, "").trim();
+  }
+
   function renderMessages() {
     if (!messages.length) {
       messagesEl.innerHTML =
@@ -120,7 +125,7 @@
         const data    = await response.json();
         const loading = document.getElementById("lp-loading");
         if (loading) loading.remove();
-        messages.push({ role: "bot", text: data.reply || "No response." });
+        messages.push({ role: "bot", text: stripSources(data.reply || "") || "No response." });
         renderMessages();
         setStatus("");
         succeeded = true;
